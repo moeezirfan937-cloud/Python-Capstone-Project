@@ -79,11 +79,3 @@ New results are written to a separate temporary directory in Colab. The original
 ## Limitations
 
 The paper does not specify all CST bounds, scalarization weights and solver settings; several independent choices are documented in the run guide. The study is two-dimensional and computational, not independently validated using experiments or ANSYS Fluent. The XFOIL parser correction addresses the observed 6.97 output format, but some multi-point output sequences still failed in the original run. Exact numerical repeatability in another runtime is not guaranteed; original dependency versions other than AeroSandbox and XFOIL and the XFOIL Git revision were not recorded. The setup script reports these for future runs.
-
-## Python skills profile
-
-Add the completed skills-profile link here before final submission.
-
-## Acknowledgement
-
-ChatGPT assisted with research planning, independent code implementation, debugging, numerical verification and documentation. The archived simulation outputs are from the completed Google Colab calculations. The unit-test dummy function is only for testing PSO mechanics and is not used to generate aerodynamic results.
