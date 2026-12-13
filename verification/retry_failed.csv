@@ -1,0 +1,5 @@
+airfoil,Re,alpha,max_iter,panels,Ncrit,status,CL,CD,CM,LD,Top_Xtr,Bot_Xtr,method
+NACA4412,1000000,0.0,300,279,9,failed,,,,,,,300_iterations
+NACA4412,1000000,0.0,300,279,9,failed,,,,,,,alpha_continuation
+NACA4412,1000000,10.0,300,279,9,failed,,,,,,,300_iterations
+NACA4412,1000000,10.0,300,279,9,converged,1.4334,0.0181,-0.0764,79.19337016574585,0.0446,0.6,alpha_continuation
